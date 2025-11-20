@@ -59,8 +59,7 @@ pwd
         "command": "npx",
         "args": [
           "-y",
-          "@modelcontextprotocol/server-sqlite",
-          "--db-path",
+          "mcp-server-sqlite-npx",
           "PASTE_YOUR_FULL_PATH_HERE/demo_data.db"
         ]
       }
@@ -73,13 +72,11 @@ pwd
 
 Example for Mac:
 ```json
-"--db-path",
 "/Users/yourname/Projects/AwesomeDataCommunity/demo_data.db"
 ```
 
 Example for Windows (use forward slashes):
 ```json
-"--db-path",
 "C:/Users/yourname/Projects/AwesomeDataCommunity/demo_data.db"
 ```
 

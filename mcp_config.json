@@ -4,8 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@modelcontextprotocol/server-sqlite",
-        "--db-path",
+        "mcp-server-sqlite-npx",
         "demo_data.db"
       ],
       "env": {}

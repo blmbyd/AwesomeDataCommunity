@@ -62,8 +62,7 @@ Loaded 20 companies from tech_companies.csv
         "command": "npx",
         "args": [
           "-y",
-          "@modelcontextprotocol/server-sqlite",
-          "--db-path",
+          "mcp-server-sqlite-npx",
           "FULL_PATH_TO/demo_data.db"
         ]
       }
@@ -109,7 +108,7 @@ nano ~/.config/Code/User/globalStorage/github.copilot-chat/mcp.json
 notepad $env:APPDATA\Code\User\globalStorage\github.copilot-chat\mcp.json
 ```
 
-3. Update the `--db-path` argument with the full path to your `demo_data.db`
+3. Update the database path argument with the full path to your `demo_data.db`
 
 ## Demo Scenarios
 
@@ -249,10 +248,10 @@ Copilot will suggest an INSERT statement with proper syntax.
 npm cache clean --force
 
 # Install server manually
-npm install -g @modelcontextprotocol/server-sqlite
+npm install -g mcp-server-sqlite-npx
 
 # Update configuration to use global install
-"command": "mcp-server-sqlite"
+"command": "mcp-server-sqlite-npx"
 ```
 
 ## Advanced Configuration
@@ -266,8 +265,7 @@ For safety, you can configure the MCP server in read-only mode:
   "command": "npx",
   "args": [
     "-y",
-    "@modelcontextprotocol/server-sqlite",
-    "--db-path",
+    "mcp-server-sqlite-npx",
     "FULL_PATH_TO/demo_data.db",
     "--readonly"
   ]
@@ -283,11 +281,11 @@ You can connect to multiple databases:
   "mcpServers": {
     "sqlite-demo": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-sqlite", "--db-path", "demo_data.db"]
+      "args": ["-y", "mcp-server-sqlite-npx", "demo_data.db"]
     },
     "sqlite-production": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-sqlite", "--db-path", "prod_data.db", "--readonly"]
+      "args": ["-y", "mcp-server-sqlite-npx", "prod_data.db", "--readonly"]
     }
   }
 }
@@ -300,8 +298,7 @@ You can connect to multiple databases:
   "command": "npx",
   "args": [
     "-y",
-    "@modelcontextprotocol/server-sqlite",
-    "--db-path",
+    "mcp-server-sqlite-npx",
     "demo_data.db"
   ],
   "env": {
