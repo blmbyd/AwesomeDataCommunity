@@ -91,8 +91,7 @@ The test script shows you the path. It looks like:
         "command": "npx",
         "args": [
           "-y",
-          "@modelcontextprotocol/server-sqlite",
-          "--db-path",
+          "mcp-server-sqlite-npx",
           "YOUR_PATH_HERE/demo_data.db"
         ]
       }

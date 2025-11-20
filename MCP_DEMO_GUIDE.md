@@ -70,8 +70,7 @@ The MCP server needs to be configured in VSCode settings. Here's the complete co
         "command": "npx",
         "args": [
           "-y",
-          "@modelcontextprotocol/server-sqlite",
-          "--db-path",
+          "mcp-server-sqlite-npx",
           "/ABSOLUTE/PATH/TO/demo_data.db"
         ]
       }
