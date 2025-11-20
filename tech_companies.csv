@@ -1,0 +1,21 @@
+company_name,headquarters_city,latitude,longitude,founded_year,employees,revenue_billions,industry,is_public
+Microsoft,Redmond,47.6740,-122.1215,1975,221000,211.9,Software,true
+Apple,Cupertino,37.3230,-122.0322,1976,164000,394.3,Hardware,true
+Google,Mountain View,37.4220,-122.0841,1998,190234,282.8,Internet,true
+Amazon,Seattle,47.6062,-122.3321,1994,1541000,514.0,E-commerce,true
+Meta,Menlo Park,37.4833,-122.1500,2004,86482,116.6,Social Media,true
+Tesla,Austin,30.2672,-97.7431,2003,127855,81.5,Automotive,true
+Netflix,Los Gatos,37.2358,-121.9623,1997,12800,31.6,Streaming,true
+Intel,Santa Clara,37.3688,-121.9745,1968,121100,63.1,Semiconductors,true
+Oracle,Austin,30.2672,-97.7431,1977,164000,50.0,Database,true
+IBM,Armonk,41.1093,-73.7214,1911,282100,60.5,IT Services,true
+SAP,Walldorf,49.2964,8.6444,1972,112000,32.2,Enterprise Software,true
+Salesforce,San Francisco,37.7749,-122.4194,1999,79390,31.4,Cloud Computing,true
+Adobe,San Jose,37.3382,-121.8863,1982,29239,19.4,Software,true
+NVIDIA,Santa Clara,37.3688,-121.9745,1993,26196,26.9,Graphics,true
+SpaceX,Hawthorne,33.9207,-118.3280,2002,13000,4.6,Aerospace,false
+Uber,San Francisco,37.7749,-122.4194,2009,32600,31.9,Transportation,true
+Airbnb,San Francisco,37.7749,-122.4194,2008,6907,8.4,Hospitality,true
+Spotify,Stockholm,59.3293,18.0686,2006,9808,12.6,Music Streaming,true
+Zoom,San Jose,37.3382,-121.8863,2011,7867,4.4,Communications,true
+Slack,San Francisco,37.7749,-122.4194,2013,2545,1.5,Collaboration,false
