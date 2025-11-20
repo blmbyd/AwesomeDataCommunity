@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sqlite-demo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sqlite",
+        "--db-path",
+        "demo_data.db"
+      ],
+      "env": {}
+    }
+  }
+}
